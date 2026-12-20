@@ -79,7 +79,9 @@ File managers are among the most frequently used tools on any computer. This lis
 
 ## Contributing
 
-Contributions are welcome! Open a pull request adding one entry per line using the format `- [Name](link) - Short, neutral description (License).`, placed alphabetically in the appropriate section. Only list actively maintained file managers.
+Contributions are welcome! Not familiar with pull requests? Just [suggest a file manager](https://github.com/cgougui/awesome-file-managers/issues/new?template=suggest-app.md) by filling in a short form.
+
+Otherwise, open a pull request adding one entry per line using the format `- [Name](link) - Short, neutral description (License).`, placed alphabetically in the appropriate section. Only list actively maintained file managers.
 
 > Maintained by the creator of [Arbora](https://arborafm.dev/). All entries are kept alphabetical and neutral.
 
